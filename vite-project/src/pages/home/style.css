@@ -1,0 +1,31 @@
+.container {
+display: flex;
+align-items: center;
+/* (flex direction serve para ficar em colunas) */
+flex-direction: column;
+padding-top: 100px;
+
+h1 {
+    color: grey;
+    font-size: 32px;
+
+form { 
+      display: flex;
+        flex-direction: column;
+         gap: 30px;
+        padding: 30px;
+        border-radius: 30px;
+        background-color:transparent ;
+        max-width: 50%;
+        width: 400px;
+        margin-bottom: 20px;
+
+     }
+
+
+    
+       
+
+}
+
+}
